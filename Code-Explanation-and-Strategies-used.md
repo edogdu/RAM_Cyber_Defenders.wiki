@@ -25,3 +25,42 @@
 
 
 ## MonoBehaviour: CardAttachListener
+
+## MonoBehaviour: AIPlayer
+
+
+## XRGrabInteractable: CardInteraction
+
+## MonoBehaviour: CardsInformation
+
+## MonoBehaviour: ClickingCardLeft
+
+## MonoBehaviour: CorrectingPostion
+
+## MonoBehaviour: DeckManager
+
+## MonoBehaviour: Dialogue
+
+## MonoBehaviour: FindAttachedCards
+
+## MonoBehaviour: FreezeDeck
+
+## MonoBehaviour: FreezeObject
+
+## MonoBehaviour: GameManager
+
+## XRSocketInteractor: GreenSocketCardHandler
+
+## MonoBehaviour: MenuController
+
+## MonoBehaviour: MessageCardLeft && MonoBehaviour: MessageWasted
+
+## XRGrabInteractable: RedCardGrabInteraction
+
+## XRSocketInteractor: RedSocketCardHandler
+
+## XRSocketInteractor: RedSocketPlayer2
+
+## XRSocketInteractor: RedSocketCardHandler
+
+## XRSocketInteractor: XRSocketCardHandler
