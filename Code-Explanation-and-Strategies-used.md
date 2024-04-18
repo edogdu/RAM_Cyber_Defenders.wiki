@@ -15,3 +15,10 @@
  <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/1c2fe4d99723fd1a1092e690608123289c2e25d7/Wiki/Images/GreenCardGrabInteraction.png" alt="Green Card Grab Interaction">
 </p>
 
+## XRGrabInteractable: RedCardGrabInteraction
+
+<strong> Similar to the above Grab Interaction, this script manages the placement of a 'Rec Card' onto a socket. Unlike the previous script, this one does not require to use the model </strong>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/1c2fe4d99723fd1a1092e690608123289c2e25d7/Wiki/Images/GreenCardGrabInteraction.png" alt="Green Card Grab Interaction">
+</p>
