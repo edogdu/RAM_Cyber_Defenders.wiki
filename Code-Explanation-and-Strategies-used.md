@@ -3,7 +3,7 @@
 <strong>This script manages the placement of a "Blue Card" onto a socket, aligning its position and rotation, activating a hidden model upon placement, and interacting with game systems like turns and drawing cards while also adjusting its physics to freeze its position and rotation when placed. BlueCardGrabInteraction also included two other socket and active them when is necessary. </strong>
 
 <p align="center">
- <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/a3cabfc7a7d95d37078f2d4e34673ae1c10140ef/Wiki/Images/BlueCardGrabInteraction.png" alt="Blue Card Grab Interaction">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/BlueCardGrabInteraction.png" alt="Blue Card Grab Interaction">
 </p>
 
 
@@ -12,19 +12,21 @@
 <strong> Similar to the BlueCardGrabInteraction, this script manages the placement of a 'Green Card' onto a socket, aligning its position and rotation, activating a hidden model upon placement, and interacting with game systems such as turns and drawing cards, while also adjusting its physics to freeze its position and rotation when placed. </strong>
 
 <p align="center">
- <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/1c2fe4d99723fd1a1092e690608123289c2e25d7/Wiki/Images/GreenCardGrabInteraction.png" alt="Green Card Grab Interaction">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/GreenCardGrabInteraction.png" alt="Green Card Grab Interaction">
 </p>
 
 ## XRGrabInteractable: RedCardGrabInteraction
 
-<strong> Similar to the above Grab Interaction, this script manages the placement of a 'Rec Card' onto a socket. Unlike the previous script, this one does not require to use the model </strong>
+<strong> Similar to the above Grab Interaction, this script manages the placement of a 'Rec Card' onto a socket. Unlike the previous script, this script will not use any model </strong>
 
 <p align="center">
- <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/1c2fe4d99723fd1a1092e690608123289c2e25d7/Wiki/Images/GreenCardGrabInteraction.png" alt="Green Card Grab Interaction">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/RedCardGrabInteraction.png" alt="Green Card Grab Interaction">
 </p>
 
 
 ## MonoBehaviour: CardAttachListener
+
+<strong> This code listens for when a card is placed in the game environment. When a card is grabbed, it checks its color and logs a message depending on whether it's blue or green. For debugging purpose, an message for debugging will be send out to the console, reproting back what is the socket it attach to. When Object is destory the listener of that object will be destory.  </strong>
 
 ## MonoBehaviour: AIPlayer
 
