@@ -57,7 +57,7 @@
 <strong> This script manages the display of the number of cards left in the deck. It updates a TextMeshPro (TMP) text component to show the count by accessing the `ReorderDeckCount` property from the associated `DeckManager` script. If the `DeckManager` is not found in the scene, it logs an error message. </strong>
 
 <p align="center">
- <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/Clicking%20Card%20Left.png" alt="CardsInformation">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/Clicking%20Card%20Left.png" alt="ClickingCardLeft">
 </p>
 
 ## MonoBehaviour: CorrectingPostion
@@ -65,12 +65,16 @@
 <strong> This script ensures that cards remain on top of the deck by moving them back if they fall below the table's surface. It checks the card's Y-position against the table's Y-position and, if the card is below the table, moves it to the top of the deck. The script initializes by finding references to the table and deck game objects. If the deck reference is null, it logs an error message. </strong>
 
 <p align="center">
- <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/Correcting%20Postion.png" alt="CardsInformation">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/Correcting%20Postion.png" alt="CorrectingPostion">
 </p>
 
-
-
 ## MonoBehaviour: DeckManager
+
+<strong> This script manages the deck of cards in the game. It shuffles card prefabs to initialize the deck, draws cards from the top, and assigns player ownership based on the current turn. It also triggers the AI player's turn and handles win conditions when the deck is empty. </strong>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/Deck%20Manager.png" alt="DeckManager">
+</p>
 
 ## MonoBehaviour: Dialogue
 
