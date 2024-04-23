@@ -86,9 +86,15 @@
 
 ## MonoBehaviour: FindAttachedCards
 
-<strong> This script locates all objects tagged as "BlueCard" in the scene and checks if they have an XR grab interactor attached. If a blue card with a grab interactor is currently selected, it logs a message indicating the card's attachment. This script is useful for performing actions on attached blue cards, such as storing references or manipulating them. </strong>
+<strong> This script locates all objects tagged as "BlueCard" in the scene and checks if they have an XR grab interactor attached. This is for debugging. If a blue card with a grab interactor is currently selected, it logs a message indicating the card's attachment. </strong>
 
 ## MonoBehaviour: FreezeDeck
+
+<strong> This script allows freezing the position and rotation of a GameObject through boolean variables set in the Unity Editor. </strong>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/Freeze%20Deck.png" alt="FreezeDeck">
+</p>
 
 ## MonoBehaviour: FreezeObject
 
