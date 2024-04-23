@@ -125,13 +125,33 @@ This script controls the menu functionality in the game. It includes methods to 
 These scripts handle displaying the number of cards left and wasted in the game. `MessageCardLeft` shows the remaining cards, while `MessageWasted` tracks and displays the wasted cards count. The latter updates continuously in the Update method and includes a method to increment the count. </strong>
 
 <p align="center">
- <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/MessageCardLeft.png" alt="GreenSocketCardHandler">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/MessageCardLeft.png" alt="MessageCardLeft">
 </p>
-
-## XRGrabInteractable: RedCardGrabInteraction
-
-## XRSocketInteractor: RedSocketCardHandler
 
 ## XRSocketInteractor: RedSocketPlayer2 && RedSocketCardHandler
 
+<strong> 
+Two script was programmed similarly.
+Two script handles interactions with red sockets, allowing them to accept cards. It manages the occupancy status of the socket, determines the type of card it accepts, and triggers actions when a card is placed. Additionally, it includes logic to destroy cards and trigger animations when a red card is placed in the socket. </strong>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/RedSocketCardHandler.png" alt="RedSocketCardHandler">
+</p>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/RedSocketPlayer2.png" alt="RedSocketPlayer2">
+</p>
+
 ## XRSocketInteractor: XRSocketCardHandler
+
+<strong> 
+This script handles interactions with XR sockets, enabling them to accept cards. It manages the occupancy status of the socket, determines the type of card it accepts, and triggers actions when a card is placed or removed. Additionally, it activates and deactivates sockets based on card placement. </strong>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/XRSocketCardHandler.png" alt="XRSocketCardHandler">
+</p>
+
+## MonoBehaviour: TipsManager
+
+<strong> 
+This script manages in-game tips to guide the player on various actions. It handles showing and hiding different tips based on the game state and player actions. Additionally, it includes functionality to disable tips after they have been shown once.</strong>
