@@ -46,7 +46,7 @@
 
 ## MonoBehaviour: CardsInformation
 
-<strong> This Unity script defines the properties of cards in the game, including their ownership (Player 1 or Player 2), symbol (representing different card types), and color (Blue, Green, or Red). It initializes these attributes and provides methods to access and compare them. Additionally, it includes functionality to check for the presence of the GameManager in the scene. </strong>
+<strong> This Unity script defines the properties of cards in the game, including their ownership (Player 1 or Player 2), symbol (representing different card types), and color (Blue, Green, or Red). It initializes these attributes and provides methods to access and compare them. Additionally, it includes functionality to check for the presence of the `GameManager` in the scene. </strong>
 
 <p align="center">
  <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/Card%20Information.png" alt="CardsInformation">
@@ -61,6 +61,14 @@
 </p>
 
 ## MonoBehaviour: CorrectingPostion
+
+<strong> This script ensures that cards remain on top of the deck by moving them back if they fall below the table's surface. It checks the card's Y-position against the table's Y-position and, if the card is below the table, moves it to the top of the deck. The script initializes by finding references to the table and deck game objects. If the deck reference is null, it logs an error message. </strong>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/Correcting%20Postion.png" alt="CardsInformation">
+</p>
+
+
 
 ## MonoBehaviour: DeckManager
 
