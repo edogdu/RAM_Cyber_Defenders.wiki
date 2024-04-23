@@ -107,7 +107,8 @@
 ## XRSocketInteractor: GreenSocketCardHandler
 
 <strong> 
-This script manages interactions with green sockets, including occupancy tracking and filtering objects based on card type. It handles object selection and deselection, updating occupancy status accordingly. Additionally, it adjusts interaction layers based on socket occupancy and attached objects. </strong>
+This script manages interactions with green sockets, including occupancy tracking and filtering objects based on card type. It handles object selection and deselection, updating occupancy status accordingly. Additionally, it adjusts interaction layers based on socket occupancy and attached objects. 
+</strong>
 
 <p align="center">
  <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/GreenSocketCardHandler.png" alt="GreenSocketCardHandler">
@@ -115,7 +116,17 @@ This script manages interactions with green sockets, including occupancy trackin
 
 ## MonoBehaviour: MenuController
 
+<strong> 
+This script controls the menu functionality in the game. It includes methods to start the game, return to the main menu, and quit the application. The `StartBtn` method loads a scene named "SecondRerrangement", the `MenuBtn` method loads a scene named "MainMenu", and the `QuitBtn` method exits the application.</strong>
+
 ## MonoBehaviour: MessageCardLeft && MonoBehaviour: MessageWasted
+
+<strong> 
+These scripts handle displaying the number of cards left and wasted in the game. `MessageCardLeft` shows the remaining cards, while `MessageWasted` tracks and displays the wasted cards count. The latter updates continuously in the Update method and includes a method to increment the count. </strong>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/MessageCardLeft.png" alt="GreenSocketCardHandler">
+</p>
 
 ## XRGrabInteractable: RedCardGrabInteraction
 
