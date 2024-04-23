@@ -30,6 +30,11 @@
 
 ## MonoBehaviour: AIPlayer
 
+<strong> This Unity script manages the behavior of an AI player in a card game. It handles tasks like picking up cards, determining where to place them based on color and available sockets, and displaying relevant dialogue. Additionally, it controls the sequence of actions during the AI player's turn and handles card movement between game areas. </strong>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/AI%20player.png" alt="AIPlayer">
+</p>
 
 ## XRGrabInteractable: CardInteraction
 
