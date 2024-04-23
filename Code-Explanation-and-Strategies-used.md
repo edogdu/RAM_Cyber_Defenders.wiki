@@ -98,6 +98,12 @@
 
 ## MonoBehaviour: GameManager
 
+<strong> This script controls game flow and scoring. It initializes game objects, manages turns, and determines winners based on occupied blue sockets. It displays scores and relevant UI elements accordingly, activating the board and play-again button while deactivating the pause menu. </strong>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/GameManager.png" alt="GameManager">
+</p>
+
 ## XRSocketInteractor: GreenSocketCardHandler
 
 ## MonoBehaviour: MenuController
@@ -108,8 +114,6 @@
 
 ## XRSocketInteractor: RedSocketCardHandler
 
-## XRSocketInteractor: RedSocketPlayer2
-
-## XRSocketInteractor: RedSocketCardHandler
+## XRSocketInteractor: RedSocketPlayer2 && RedSocketCardHandler
 
 ## XRSocketInteractor: XRSocketCardHandler
