@@ -44,10 +44,13 @@
  <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/Card%20Interaction.png" alt="CardInteraction">
 </p>
 
-
-
-
 ## MonoBehaviour: CardsInformation
+
+<strong> This script handles card attributes such as player ownership, symbol, and color within the game. It includes methods to get and set these attributes, as well as a comparison function to check if two cards have matching symbols or if one of them has a wildcard symbol. </strong>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/Card%20Information.png" alt="CardsInformation">
+</p>
 
 ## MonoBehaviour: ClickingCardLeft
 
