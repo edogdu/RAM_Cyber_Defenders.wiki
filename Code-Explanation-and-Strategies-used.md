@@ -46,13 +46,19 @@
 
 ## MonoBehaviour: CardsInformation
 
-<strong> This script handles card attributes such as player ownership, symbol, and color within the game. It includes methods to get and set these attributes, as well as a comparison function to check if two cards have matching symbols or if one of them has a wildcard symbol. </strong>
+<strong> This Unity script defines the properties of cards in the game, including their ownership (Player 1 or Player 2), symbol (representing different card types), and color (Blue, Green, or Red). It initializes these attributes and provides methods to access and compare them. Additionally, it includes functionality to check for the presence of the GameManager in the scene. </strong>
 
 <p align="center">
  <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/Card%20Information.png" alt="CardsInformation">
 </p>
 
 ## MonoBehaviour: ClickingCardLeft
+
+<strong> This script manages the display of the number of cards left in the deck. It updates a TextMeshPro (TMP) text component to show the count by accessing the `ReorderDeckCount` property from the associated `DeckManager` script. If the `DeckManager` is not found in the scene, it logs an error message. </strong>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/Clicking%20Card%20Left.png" alt="CardsInformation">
+</p>
 
 ## MonoBehaviour: CorrectingPostion
 
