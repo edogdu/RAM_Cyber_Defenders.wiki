@@ -106,6 +106,13 @@
 
 ## XRSocketInteractor: GreenSocketCardHandler
 
+<strong> 
+This script manages interactions with green sockets, including occupancy tracking and filtering objects based on card type. It handles object selection and deselection, updating occupancy status accordingly. Additionally, it adjusts interaction layers based on socket occupancy and attached objects. </strong>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/GreenSocketCardHandler.png" alt="GreenSocketCardHandler">
+</p>
+
 ## MonoBehaviour: MenuController
 
 ## MonoBehaviour: MessageCardLeft && MonoBehaviour: MessageWasted
