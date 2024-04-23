@@ -38,6 +38,15 @@
 
 ## XRGrabInteractable: CardInteraction
 
+<strong> This script allows cards to interact with sockets in a VR environment. When a card enters a socket, it aligns with it, freezes in place, and activates a hidden model associated with it. When the card leaves the socket, it resets its state and hides the model.</strong>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/Card%20Interaction.png" alt="CardInteraction">
+</p>
+
+
+
+
 ## MonoBehaviour: CardsInformation
 
 ## MonoBehaviour: ClickingCardLeft
