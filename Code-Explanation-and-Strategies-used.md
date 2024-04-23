@@ -117,7 +117,7 @@ This script manages interactions with green sockets, including occupancy trackin
 ## MonoBehaviour: MenuController
 
 <strong> 
-This script controls the menu functionality in the game. It includes methods to start the game, return to the main menu, and quit the application. The `StartBtn` method loads a scene named "SecondRerrangement", the `MenuBtn` method loads a scene named "MainMenu", and the `QuitBtn` method exits the application.</strong>
+This script controls the menu functionality in the game. It includes methods to start the game, return to the main menu, and quit the application. The `StartBtn` method loads a scene named "SecondRerrangement", the `MenuBt` method loads a scene named "MainMenu", and the `QuitBtn` method exits the application.</strong>
 
 ## MonoBehaviour: MessageCardLeft && MonoBehaviour: MessageWasted
 
