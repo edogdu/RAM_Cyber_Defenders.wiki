@@ -78,6 +78,13 @@
 
 ## MonoBehaviour: Dialogue
 
+<strong> This script manages dialogue display in the game. It updates a TextMeshProUGUI component with card-related dialogue and activates a textbox to show it. The `Speech` method triggers the dialogue update, and a coroutine controls the duration of the textbox display. There's also commented-out code attempting to manage the textbox's visibility per turn, which may be revisited later. </strong>
+
+<p align="center">
+ <img src="https://github.com/edogdu/RAM_Cyber_Defenders/blob/982ddb9fd5ff8af566703fc65f9073bab5b20937/Wiki%20Resource/image/Dialogue.png" alt="DeckManager">
+</p>
+
+
 ## MonoBehaviour: FindAttachedCards
 
 ## MonoBehaviour: FreezeDeck
