@@ -24,8 +24,6 @@ There are four icon categories of cards that must be matched in order to defend 
 
 ![Screenshot 2024-04-22 024011](https://github.com/edogdu/RAM_Cyber_Defenders/assets/145424979/e814fd0e-f598-48a6-b5ac-784d06be2f23)
 
-***
-
 
 ## VR Controls
 
@@ -42,8 +40,30 @@ Once you’ve booted up the game, hit Start on the main menu to go to the game r
 
 ***
 
-On the right side of the table is the draw pile where you will grab new cards, and the discard pile on the left side. They will be on screen instructions around the board, which can be disabled if you press the Disable Tips button to your right. The game starts with your turn, so draw a card from the draw pile. If it’s a blue card, place it on the Assets are when you see a blue hologram over the board. If you draw a green card, move it in front of a matching blue card in the Defense area, or drag and place it in the discard pile if you can’t use it. If you draw a red card, place it in front of an opponent’s matching green or red cards to destroy their card, or discard the card. A cyber attack card can destroy any green or blue card. Once you’ve placed a card, the opponent will draw and place or discard their card, then it will be your turn again. The game keeps going until all cards have been placed or discarded, and the winner will be the one with more asset cards.
+On the right side of the table is the draw pile where you will grab new cards, and the discard pile on the left side. 
 
+***
+![Screenshot (242)](https://github.com/edogdu/RAM_Cyber_Defenders/assets/145424979/200b1211-b1b7-4702-b825-18609589bf95)
 
+***
 
-## (Further update pending)
+They will be on screen instructions around the board, which can be disabled if you press the Disable Tips button to your right. The game starts with your turn, so draw a card from the draw pile by pointing at the card and holding the grip button. If it’s a blue card, place it on the Assets area when you see a blue hologram over the board. 
+
+***
+
+![Screenshot (233)](https://github.com/edogdu/RAM_Cyber_Defenders/assets/145424979/d3f72ce9-a4c2-48ae-a99d-a60198e424a2)
+
+***
+
+If you draw a green card, move it in front of a matching blue card in the Defense area, or drag and place it in the discard pile if you can’t use it. If you draw a red card, place it in front of an opponent’s matching green or red cards to destroy their card, or discard the card. A cyber attack card can destroy any green or blue card.
+
+***
+![Screenshot 235](https://github.com/edogdu/RAM_Cyber_Defenders/assets/145424979/5ba34372-a4d7-4e91-9038-7dc6cea4e7fd)
+
+***
+
+Once you’ve placed a card, the opponent will draw and place or discard their card, then it will be your turn again. The game keeps going until all cards have been placed or discarded, and the winner will be the one with more asset cards.
+
+***
+![Screenshot (241)](https://github.com/edogdu/RAM_Cyber_Defenders/assets/145424979/52045225-a4f3-4292-b8d8-054306b6126d)
+
