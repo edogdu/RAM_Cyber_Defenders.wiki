@@ -51,7 +51,7 @@ They will be on screen instructions around the board, which can be disabled if y
 
 ***
 
-![Screenshot (233)](https://github.com/edogdu/RAM_Cyber_Defenders/assets/145424979/d3f72ce9-a4c2-48ae-a99d-a60198e424a2)
+![Screenshot (233)](https://github.com/edogdu/RAM_Cyber_Defenders/assets/145424979/164c055d-3ee0-4ce1-a410-36643524baa5)
 
 ***
 
