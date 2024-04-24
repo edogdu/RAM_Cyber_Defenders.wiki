@@ -1,5 +1,3 @@
-Welcome to the RAM_Cyber_Defenders wiki!
-
 ## Coding and Game Resources
 
 - [How to Use GitHub with Unity](https://www.youtube.com/watch?v=qpXxcvS-g3g): This tutorial provides a comprehensive guide on integrating GitHub with Unity for efficient version control and collaboration.
