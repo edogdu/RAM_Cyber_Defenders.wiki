@@ -29,6 +29,10 @@ There are four icon categories of cards that must be matched in order to defend 
 
 The game uses the trigger button, grip button, and control stick of the VR controller. To navigate the in game menus, point your controller at the Menu buttons and press the trigger button. Once in the game, point at a card from the draw pile, then press and hold the grip button to grab that card. Use the control stick to move the card you’re holding closer or farther from your hand. Use this to play cards in further areas or if you need to place a card in the discard pile.
 
+***
+![Quest Controller Diagram](https://github.com/edogdu/RAM_Cyber_Defenders/assets/145424979/629d35f0-2b6e-4819-8e45-794b1dae6f56)
+
+
 ## VR Gameplay
 
 
