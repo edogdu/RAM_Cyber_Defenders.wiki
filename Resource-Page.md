@@ -24,6 +24,9 @@ We used assets from [Cyber Threat Guardian](https://cias.utsa.edu/ctg/) by Infra
 - [Shield](https://assetstore.unity.com/packages/3d/props/weapons/shield-61351)
 - Adobe Mixamo TY Model and Animations
 
-
+## Visual Assets
+- [Sci-fi GUI](https://assetstore.unity.com/packages/2d/gui/sci-fi-gui-skin-15606)
+- [Particle Effects Collection](https://assetstore.unity.com/packages/vfx/particles/particle-collection-skj-2016-free-samples-72399)
+- [Space Skybox](https://assetstore.unity.com/packages/2d/textures-materials/sky/skybox-series-free-103633)
 
 ---
