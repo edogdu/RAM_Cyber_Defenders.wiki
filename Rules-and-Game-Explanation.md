@@ -10,9 +10,21 @@ There are three types of cards, Asset card, which are the blue cards that must b
 ## Setup
 
 There are three types of cards, Asset card, which are the blue cards that must be placed first to start building your network, Defense cards, which are the green cards that can be placed in front of matching asset cards to defend them, and Attack cards, which are the red cards that can be used to break your opponents’ defenses or destroy their assets. 
+
+***
+
 ![Screenshot 2024-04-22 022906](https://github.com/edogdu/RAM_Cyber_Defenders/assets/145424979/8e398002-5a78-408a-bc74-6d513a6caca6)
+
+
+***
+
 There are four icon categories of cards that must be matched in order to defend blue cards with green cards or to destroy them with a red card. The game ends when all cards have been used or discarded, and the player with the most assets cards is the winner.
+
+***
+
 ![Screenshot 2024-04-22 024011](https://github.com/edogdu/RAM_Cyber_Defenders/assets/145424979/e814fd0e-f598-48a6-b5ac-784d06be2f23)
+
+***
 
 
 ## VR Controls
@@ -23,7 +35,12 @@ The game uses the trigger button, grip button, and control stick of the VR contr
 
 
 Once you’ve booted up the game, hit Start on the main menu to go to the game room. You will see the table, the board, and the opponent across the table.
+
+***
+
 ![Screenshot (225)](https://github.com/edogdu/RAM_Cyber_Defenders/assets/145424979/f3d410da-e242-490b-9c46-93c27f620b25)
+
+***
 
 On the right side of the table is the draw pile where you will grab new cards, and the discard pile on the left side. They will be on screen instructions around the board, which can be disabled if you press the Disable Tips button to your right. The game starts with your turn, so draw a card from the draw pile. If it’s a blue card, place it on the Assets are when you see a blue hologram over the board. If you draw a green card, move it in front of a matching blue card in the Defense area, or drag and place it in the discard pile if you can’t use it. If you draw a red card, place it in front of an opponent’s matching green or red cards to destroy their card, or discard the card. A cyber attack card can destroy any green or blue card. Once you’ve placed a card, the opponent will draw and place or discard their card, then it will be your turn again. The game keeps going until all cards have been placed or discarded, and the winner will be the one with more asset cards.
 
