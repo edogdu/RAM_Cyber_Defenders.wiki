@@ -10,6 +10,8 @@ There are three types of cards, Asset card, which are the blue cards that must b
 ## Setup
 
 There are three types of cards, Asset card, which are the blue cards that must be placed first to start building your network, Defense cards, which are the green cards that can be placed in front of matching asset cards to defend them, and Attack cards, which are the red cards that can be used to break your opponents’ defenses or destroy their assets. There are four icon categories of cards that must be matched in order to defend blue cards with defense to destroy them with a red card. The game ends when all cards have been used or discarded, and the player with the most assets cards is the winner.
+![Screenshot 2024-04-22 022906](https://github.com/edogdu/RAM_Cyber_Defenders/assets/145424979/8e398002-5a78-408a-bc74-6d513a6caca6)
+
 
 ## VR Controls
 
