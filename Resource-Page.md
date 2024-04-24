@@ -19,7 +19,7 @@ Welcome to the RAM_Cyber_Defenders wiki!
 
 ### Card & Board Image Assets
 
-- Access image assets for cards and boards from the CIAS Card Games project for use in the projects.
+-[Assets from Cyber Threat Guardian.](https://cias.utsa.edu/ctg/)
 
 ### Hand Model and Setup
 
