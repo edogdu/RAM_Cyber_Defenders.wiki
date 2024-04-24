@@ -19,7 +19,7 @@ Welcome to the RAM_Cyber_Defenders wiki!
 
 ### Card & Board Image Assets
 
-[Assets from Cyber Threat Guardian.](https://cias.utsa.edu/ctg/)
+We used assets from [Cyber Threat Guardian.](https://cias.utsa.edu/ctg/) created by CIAS. 
 
 ### Hand Model and Setup
 
