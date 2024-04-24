@@ -15,10 +15,7 @@ Welcome to the RAM_Cyber_Defenders wiki!
 - [Menu Chalk Board](https://assetstore.unity.com/packages/3d/characters/menu-chalk-board-101989)
 - [Padlock](https://assetstore.unity.com/packages/3d/props/padlock-231052)
 - [Shield](https://assetstore.unity.com/packages/3d/props/weapons/shield-61351)
-
-### Adobe Mixamo TY Model and Animations
-
-- Explore various animations and the TY model from Adobe Mixamo to enhance your project's visual appeal and interactivity.
+- Adobe Mixamo TY Model and Animations
 
 ### Card & Board Image Assets
 
