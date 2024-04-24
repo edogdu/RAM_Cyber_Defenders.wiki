@@ -10,7 +10,7 @@ We used assets from [Cyber Threat Guardian](https://cias.utsa.edu/ctg/) by Infra
 
 ## Hand Model and Setup
 
-- Fist Full of Shrimp: 2023 Unity VR Basics - Input System and VR Hands
+- Fist Full of Shrimp: 2023 Unity VR Basics - [Input System and VR Hands](https://www.youtube.com/watch?v=vGZlTfZIfRo&list=PLX8u1QKl_yPD4IQhcPlkqxMt35X2COvm0&index=2&ab_channel=FistFullofShrimp)
 - [VR Hands Model](https://developer.oculus.com/downloads/package/oculus-hand-models/): Utilize Oculus Hand Models to implement realistic hand interactions in your Unity VR projects.
 
 ## Model Assets
