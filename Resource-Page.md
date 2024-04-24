@@ -6,6 +6,14 @@ Welcome to the RAM_Cyber_Defenders wiki!
 - [Learn Unity Pathways](https://learn.unity.com/pathways): Explore Unity's guided learning pathways to enhance your skills and knowledge in game development.
 - [CIAS Card Games - Cyber Threat Guardian](https://cias.utsa.edu/ctg/): Dive into the CIAS Card Games project, Cyber Threat Guardian, for engaging and educational gameplay focused on cybersecurity awareness.
 
+### Card & Board Image Assets
+
+We used assets from [Cyber Threat Guardian](https://cias.utsa.edu/ctg/) by Infrastructure Assurance and Security (CIAS) at the University of Texas at San Antonio (UTSA).
+
+### Hand Model and Setup
+
+- Fist Full of Shrimp: 2023 Unity VR Basics - Input System and VR Hands
+- [VR Hands Model](https://developer.oculus.com/downloads/package/oculus-hand-models/): Utilize Oculus Hand Models to implement realistic hand interactions in your Unity VR projects.
 ### Model Assets
 
 - [Black Gaming Console](https://assetstore.unity.com/packages/3d/props/electronics/black-gaming-console-52368)
@@ -17,13 +25,6 @@ Welcome to the RAM_Cyber_Defenders wiki!
 - [Shield](https://assetstore.unity.com/packages/3d/props/weapons/shield-61351)
 - Adobe Mixamo TY Model and Animations
 
-### Card & Board Image Assets
 
-We used assets from [Cyber Threat Guardian](https://cias.utsa.edu/ctg/) by Infrastructure Assurance and Security (CIAS) at the University of Texas at San Antonio (UTSA).
-
-### Hand Model and Setup
-
-- Fist Full of Shrimp: 2023 Unity VR Basics - Input System and VR Hands
-- [VR Hands Model](https://developer.oculus.com/downloads/package/oculus-hand-models/): Utilize Oculus Hand Models to implement realistic hand interactions in your Unity VR projects.
 
 ---
