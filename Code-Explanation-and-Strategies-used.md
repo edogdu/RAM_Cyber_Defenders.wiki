@@ -1,3 +1,7 @@
+Strategies:
+
+While we implementing this game, We uses [Unity Engine's XR ​Interaction ​Toolkit](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.0/api/UnityEngine.XR.Interaction.Toolkit.html). Mainly we use its [Class XRGrabInteractable](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.0/api/UnityEngine.XR.Interaction.Toolkit.XRGrabInteractable.html) and [XR Socket Interactor](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.0/manual/xr-socket-interactor.html). 
+
 ## XRGrabInteractable: BlueCardGrabInteraction
 
 <strong>This script manages the placement of a "Blue Card" onto a socket, aligning its position and rotation, activating a hidden model upon placement, and interacting with game systems like turns and drawing cards while also adjusting its physics to freeze its position and rotation when placed. BlueCardGrabInteraction also included two other socket and active them when is necessary. </strong>
