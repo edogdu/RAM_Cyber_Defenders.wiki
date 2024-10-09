@@ -1,12 +1,14 @@
-# VR Cyber Game Development CS-4091 - 020
+# VR Cyber Threat Guardian Card Game
 
 ## Credit:
 
 This VR experience is inspired by the real game "Cyber Threat Guardian" developed by the Center for Infrastructure Assurance and Security (CIAS) at the University of Texas at San Antonio (UTSA). To learn more about the original game, please visit [CIAS at UTSA Cyber Threat Guardian](https://cias.utsa.edu/ctg/).
+This project is the part of the Capstone Project at Angelo State University, advised by three faculties, Dr. Erdoğan Doğdu(Computer Science Department), Dr. Roya Choupani(Computer Science Department), and Ms. Leila Yarian(Visual and Performing Arts Department).
 
-## CyberGuard: Augmented Reality/Virtual Reality Cybersecurity Card Game
 
-Welcome to the Cyber Threat Guardian (CTG) VR project repository. This project is a part of the CS-4091 Research Class, aimed at exploring new ways to teach cybersecurity to children. In this adaptation, we've transformed the Cyber Threat Guardian (CTG) physical card game into a virtual reality (VR) experience, allowing kids to immerse themselves in a cyber environment while introducing them to new cybersecurity concepts.
+## CyberGuard: Virtual Reality Cybersecurity Card Game
+
+Welcome to the Cyber Threat Guardian (CTG) VR project repository. This project is aimed at exploring new ways to teach cybersecurity to children. In this adaptation, we've transformed the Cyber Threat Guardian (CTG) physical card game into a virtual reality (VR) experience, allowing kids to immerse themselves in a cyber environment while introducing them to new cybersecurity concepts.
 
 ## Project Overview
 
@@ -36,8 +38,12 @@ To experience CTG VR, follow these steps:
 
 ## Contributors for this Project
 
+**Beta 1.x**
 - Professor: Dr. Erdogan Dogdu
-- Student: Zhi Yong Li
-- Student: Luis Ocada
+- Student: Zhi Yong Li, Luis Ocada
+
+**Beta 2.x**
+- Professor: Dr. Erdogan Dogdu, Dr. Roya Choupani, Ms. Leila Yarian
+- Student: Euijin Jung, Luis Ocada, Luke Anderson
 
 This is the end of the README page. Thank you for reading our README. The project is still in development, and we hope to add more concepts and polish.
